@@ -1,0 +1,28 @@
+.menuItem {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    filter 180ms ease,
+    background-color 180ms ease;
+}
+
+.menuItem:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 28px 64px rgba(15, 23, 42, 0.2);
+  filter: brightness(1.04);
+}
+
+.hubButton {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    filter 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.hubButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.16);
+  filter: brightness(1.03);
+}
